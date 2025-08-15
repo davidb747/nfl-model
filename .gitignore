@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+# Data / outputs
+data/
+*.csv
+*.parquet
+*.pkl
+# Notebooks
+.ipynb_checkpoints/
+# OS
+.DS_Store
